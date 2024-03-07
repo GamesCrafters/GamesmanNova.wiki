@@ -2,7 +2,7 @@
 
 GamesmanNova (or Nova) is a research project developed at the University of California, Berkeley, dedicated to the efficient computation of optimal strategies in large extensive-form games. It does this via a standalone binary with many game interfaces and implementations within an extensible software system, made accessible through multiple user interfaces.
 
-### History of Nova
+## History
 
 This project's inspiration is due to [GamesmanClassic](https://github.com/GamesCrafters/GamesmanClassic), a project created by [Professor Dan Garcia](https://www2.eecs.berkeley.edu/Faculty/Homepages/garcia.html) and contributed to by numerous undergraduate and graduate students. Nova was created in the Spring of 2023 in an independent effort with the intention of making a reformulation of GamesmanClassic with richer and more general interfaces which would be more ergonomic to use.
 
