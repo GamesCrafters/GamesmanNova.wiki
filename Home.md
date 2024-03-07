@@ -20,4 +20,4 @@ I am elated that the project has received as much attention as it has, even if i
 
 What makes me most excited about this project is being able to share the love I have for this subject with others in a constructive way. There are also many vectors of research I am excited to see develop; in particular, I am looking forward to seeing the intersection of collaborative game theory and applied computer science grow into a useful policy-making toolset for the distributed optimization of interactions within both human and machine systems. 
 
--- Max Fierro, 03/06/2024
+-- [Max Fierro](www.maxfierro.me), 03/06/2024
