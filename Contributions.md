@@ -67,4 +67,4 @@ Make sure that your changes are specific and self-contained. This generally mean
 
 ### 4. Testing
 
-Aim to have ample test coverage with module-specific `#[cfg(test)]` submodules. This obviously does not include things like interfaces and simple logic, but any logic that someone cannot understand within 10 seconds of looking at it should generally be tested.
+Aim to have ample test coverage with module-specific `#[cfg(test)]` submodules. This obviously does not include things like interfaces and simple logic, but any code that a Border Collie could not understand within 10 seconds of looking at it should generally be tested.
