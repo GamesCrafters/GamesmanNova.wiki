@@ -29,7 +29,7 @@ git push
 
 Please follow the following structure, style, and design guidelines when contributing to Nova.
 
-## 1. Module layout
+### 1. Module layout
 
 Each new module should have a corresponding file, with the sole exception of "category" modules (modules which do not contain anything themselves, except more modules). Namely, please make sure that you do not include any empty files that look like this:
 
@@ -48,7 +48,7 @@ pub mod module0 {
 }
 ```
 
-## 2. Documentation
+### 2. Documentation
 
 All `pub` items should be thoroughly documented with internal or external rustdocs:
 ```
@@ -60,10 +60,10 @@ pub item...
 
 Read [this guide](https://doc.rust-lang.org/rustdoc/how-to-write-documentation.html) for an overview of writing rustdocs. Please avoid the use of rustdoc tests, and instead opt to use `#[cfg(test)]` modules. 
 
-## 3. Containment
+### 3. Containment
 
 Make sure that your changes are specific and self-contained. This generally means that your proposals should not include changes across multiple top-level modules, and that they should be logically correlated. This is more of a skill; if you are unsure, a good way of making sure you don't overextend is by keeping your changes relatively small (<250 lines). 
 
-## 4. Testing
+### 4. Testing
 
 Aim to have ample test coverage with module-specific `#[cfg(test)]` submodules. This obviously does not include things like interfaces and simple logic, but any logic that someone cannot understand within 10 seconds of looking at it should generally be tested.
