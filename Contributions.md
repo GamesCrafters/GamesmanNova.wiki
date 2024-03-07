@@ -13,7 +13,7 @@ git checkout -b dev-FEATURE
 git push --set-upstream origin dev-FEATURE
 ``` 
 
-2. Create and commit your changes to your `FEATURE` branch.
+2. Create and commit your changes to your `dev-FEATURE` branch.
 ```
 git add CHANGES
 git commit -m USEFUL_MESSAGE
