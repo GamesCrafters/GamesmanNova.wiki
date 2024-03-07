@@ -25,7 +25,7 @@ git push
 
 4. [Create a PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) to merge your changes onto `dev`.
 
-# Contribution guidelines
+## Contribution guidelines
 
 Please follow the following structure, style, and design guidelines when contributing to Nova.
 
