@@ -4,7 +4,7 @@ Anyone. While free read-write access is restricted to the [GamesCrafters](https:
 
 # How to contribute?
 
-Please follow these general steps:
+The first step is to find a project; take a look at the [issues](https://github.com/GamesCrafters/GamesmanNova/issues) page to see what the project is missing. Please follow these general steps:
 
 1. Create a feature branch off `dev`.
 ```
