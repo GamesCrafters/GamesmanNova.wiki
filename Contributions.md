@@ -6,16 +6,17 @@ Anyone. While free read-write access is restricted to the [GamesCrafters](https:
 
 The first step is to find a project; take a look at the [issues](https://github.com/GamesCrafters/GamesmanNova/issues) page to see what the project is missing. Please follow these general steps:
 
-1. Create a feature branch off `dev`.
+1. Create a feature branch off `dev` and push it.
 ```
 git checkout dev
-git checkout -b <FEATURE>
+git checkout -b dev-FEATURE
+git push --set-upstream origin dev-FEATURE
 ``` 
 
-2. Create and commit your changes to your `<FEATURE>` branch.
+2. Create and commit your changes to your `FEATURE` branch.
 ```
-git add <CHANGES>
-git commit -m <USEFUL_MESSAGE>
+git add CHANGES
+git commit -m USEFUL_MESSAGE
 ```
 
 3. Push your changes to this repository (or your fork).
