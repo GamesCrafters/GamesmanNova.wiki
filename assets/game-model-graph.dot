@@ -1,14 +1,6 @@
 digraph games {
     node [style=filled, fillcolor=white, shape=ellipse, color=slategrey]
     
-    game -> probabilistic
-    game -> infinite
-    game -> "general-sum"
-    game -> "n-player"
-    game -> composite
-    game -> imperfect
-    
-    game [fillcolor=white]
     discrete [fillcolor=mediumpurple1]
     deterministic [fillcolor=mediumpurple1]
     "general-sum" [fillcolor=indianred1]
@@ -54,6 +46,16 @@ digraph games {
         cyclic -> acyclic
         
         label="Structure"
+        style=filled
+        color=lightgrey
+        labelloc=b
+    }
+    
+    subgraph cluster_7 {
+        "transferrable utility"
+        "non-transferrable utility"
+        
+        label="Collaboration*"
         style=filled
         color=lightgrey
         labelloc=b
