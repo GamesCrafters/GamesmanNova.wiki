@@ -1,0 +1,104 @@
+digraph games {
+    subgraph fundamental {
+        node [style=filled, fillcolor=white, shape=ellipse, color=slategrey]
+        
+        game -> probabilistic
+        game -> infinite
+        game -> "general-sum"
+        game -> "n-player"
+        game -> composite
+        game -> imperfect
+        
+        game [fillcolor=white]
+        discrete [fillcolor=mediumpurple1]
+        deterministic [fillcolor=mediumpurple1]
+        "general-sum" [fillcolor=indianred1]
+        "classic-sum" [fillcolor=palegreen2]
+        "n-player" [fillcolor=paleturquoise2]
+        "2-player" [fillcolor=paleturquoise2]
+        "1-player" [fillcolor=paleturquoise2]
+        
+        subgraph cluster_0 {
+            probabilistic -> deterministic
+            
+            label="Probability"
+            color=lightgrey
+            style=filled
+            labelloc=b
+        }
+        
+        subgraph cluster_1 {
+            infinite -> continuous
+            infinite -> discrete
+            finite -> discrete
+            infinite -> finite
+            continuous -> discrete
+            
+            
+            label="Cardinality"
+            color=lightgrey
+            style=filled
+            labelloc=b
+        }
+        
+        subgraph cluster_3 {
+            "n-player" -> "2-player" -> "1-player"
+            
+            label="Player Count"
+            color=lightgrey
+            style=filled
+            labelloc=b
+        }
+        
+        subgraph cluster_41 {
+            composite -> cyclic
+            composite -> acyclic
+            cyclic -> acyclic
+            
+            label="Structure"
+            style=filled
+            color=lightgrey
+            labelloc=b
+        }
+        
+        subgraph cluster_6 {
+            imperfect -> perfect
+            
+            label="Information"
+            color=lightgrey
+            style=filled
+            labelloc=b
+        }
+        
+        subgraph cluster_2 {
+            "general-sum" -> "combinatorial*"
+            "general-sum" -> "classic-sum"
+            "zero-sum" -> "combinatorial*" 
+            
+            subgraph cluster_21 {
+                "general-sum" -> "zero-sum"
+                
+                label="Real Utility"
+                style=filled
+                color=grey
+                labelloc=b
+            }
+            
+            subgraph cluster_22 {
+                "classic-sum" -> "combinatorial*"
+                
+                label="Simple Utility";
+                style=filled
+                color=grey
+                labelloc=b
+            }
+            
+            label="Utility Measure"
+            color=lightgrey
+            style=filled
+            labelloc=b
+        }
+    }
+    
+    bgcolor=transparent
+}
