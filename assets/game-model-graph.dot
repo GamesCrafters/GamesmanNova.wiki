@@ -33,7 +33,6 @@ digraph games {
         infinite -> finite
         continuous -> discrete
         
-        
         label="Cardinality"
         color=lightgrey
         style=filled
