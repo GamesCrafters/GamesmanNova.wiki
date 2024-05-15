@@ -1,3 +1,3 @@
 ## Introduction
 
-* [Home](Home.md)
+* [Home](https://github.com/GamesCrafters/GamesmanNova/wiki/Home)
