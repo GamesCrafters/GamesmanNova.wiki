@@ -6,7 +6,11 @@
 
 ### Software Architecture
 
+* [TODO]()
+
 ### Usage Guides
+
+* [TODO]()
 
 # Collaboration
 
@@ -19,3 +23,4 @@
 
 * [Information](https://github.com/GamesCrafters/GamesmanNova/wiki/Meeting-Information)
 * [Notes Index](https://github.com/GamesCrafters/GamesmanNova/wiki/Meeting-Notes-Index)
+
