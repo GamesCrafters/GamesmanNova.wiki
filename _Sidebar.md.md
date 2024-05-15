@@ -1,12 +1,10 @@
-## Introduction
-
-* [Home](https://github.com/GamesCrafters/GamesmanNova/wiki/Home)
+# Documentation
 
 # Collaboration
 
 * [Contributing](https://github.com/GamesCrafters/GamesmanNova/wiki/Contributing)
 
-## Meetings
+### Meetings
 
 * [Information](https://github.com/GamesCrafters/GamesmanNova/wiki/Meeting-Information)
 * [Notes Index](https://github.com/GamesCrafters/GamesmanNova/wiki/Meeting-Notes-Index)
