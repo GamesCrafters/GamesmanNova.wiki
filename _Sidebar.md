@@ -2,7 +2,7 @@
 
 ### Theoretical Framework
 
-* [Game Model](https://github.com/GamesCrafters/GamesmanNova/wiki/Game-Model.md)
+* [Game Model](https://github.com/GamesCrafters/GamesmanNova/wiki/Game-Model)
 
 ### Software Architecture
 
@@ -12,10 +12,10 @@
 
 ### Contributing
 
-* [Branch Rules](https://github.com/GamesCrafters/GamesmanNova/wiki/Branch-Rules.md)
-* [Style Standards](https://github.com/GamesCrafters/GamesmanNova/wiki/Style-Standards.md)
+* [Branch Rules](https://github.com/GamesCrafters/GamesmanNova/wiki/Branch-Rules)
+* [Style Standards](https://github.com/GamesCrafters/GamesmanNova/wiki/Style-Standards)
 
 ### Meetings
 
-* [Information](https://github.com/GamesCrafters/GamesmanNova/wiki/Meeting-Information.md)
-* [Notes Index](https://github.com/GamesCrafters/GamesmanNova/wiki/Meeting-Notes-Index.md)
+* [Information](https://github.com/GamesCrafters/GamesmanNova/wiki/Meeting-Information)
+* [Notes Index](https://github.com/GamesCrafters/GamesmanNova/wiki/Meeting-Notes-Index)
